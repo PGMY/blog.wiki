@@ -1,1 +1,2 @@
-Welcome to the blog wiki!
+# 初期設定
+[Octopress](http://octopress.org/)
